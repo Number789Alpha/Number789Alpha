@@ -1,0 +1,221 @@
+{
+  "username": "Number789Alpha",
+  "name": "Priyank Mishra",
+  "tagline": "Final-Year B.Tech (Data Science) · Bennett University · Turning raw data into intelligence",
+  "role": "Final-Year B.Tech Student | Data Science | Data Analytics | Data Engineering | Software Development",
+  "university": "Bennett University",
+  "location": "India",
+  "email": "mailto:priyankmishra.work@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/priyank-mishra-data/",
+  "portfolio": {
+    "url": "https://github.com/Number789Alpha",
+    "status": "Coming Soon"
+  },
+  "resume": {
+    "url": "https://github.com/Number789Alpha/Number789Alpha/blob/main/assets/Priyank_Mishra_Resume.pdf",
+    "status": "PDF"
+  },
+  "theme": {
+    "bg_primary": "#0B0F19",
+    "bg_secondary": "#151B2B",
+    "bg_elevated": "#1C2438",
+    "border": "#252F47",
+    "accent": "#FFB81C",
+    "accent_dim": "#9E7211",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A0A8B8",
+    "text_muted": "#6B7489",
+    "heading_font": "Instrument Serif",
+    "body_font": "Hanken Grotesk"
+  },
+  "featured_projects": [
+    {
+      "slug": "urbanpulse",
+      "repo": "UrbanPulse",
+      "title": "UrbanPulse",
+      "subtitle": "Urban Environmental Intelligence Platform",
+      "category": "Data Analytics / Statistical Analysis",
+      "description": "Self-updating environmental intelligence platform & ETL pipeline ingesting weather, AQI & solar data with 30-day Z-score anomaly detection.",
+      "tech": ["Python", "Pandas", "NumPy", "SQL", "Streamlit", "Plotly"],
+      "highlights": [
+        "Automated 30-min weather, AQI & PM2.5 ingestion",
+        "30-day Z-score statistical anomaly detection",
+        "Historical baselines & interactive wellness scores"
+      ],
+      "demo_url": "https://urbanpulse-ffohnogagy7zsj4jgjjjki.streamlit.app/",
+      "status": "Live"
+    },
+    {
+      "slug": "cricbuzz-livestats",
+      "repo": "Crickbuzz-scorecard",
+      "title": "Cricbuzz LiveStats",
+      "subtitle": "Cricket Data Intelligence Platform",
+      "category": "Data Engineering / Data Analytics",
+      "description": "Real-time cricket live score extractor & analytics platform powered by SQLite/MySQL pipelines, RapidAPI feeds, and interactive Plotly dashboards.",
+      "tech": ["Python", "SQL", "Pandas", "SQLite", "MySQL", "Streamlit", "Plotly"],
+      "highlights": [
+        "Automated match & scorecard data ingestion",
+        "Relational SQLite/MySQL storage & ETL transforms",
+        "Interactive player & match analytics views"
+      ],
+      "demo_url": "",
+      "status": "Verified"
+    },
+    {
+      "slug": "credit-card-analytics",
+      "repo": "credit-card-analytics",
+      "title": "Credit Card Analytics",
+      "subtitle": "100K+ Transaction Intelligence Suite",
+      "category": "Data Analytics / Business Intelligence",
+      "description": "End-to-end credit card transaction analytics across 100K+ records (2013–2024) uncovering customer spending patterns and financial KPIs.",
+      "tech": ["SQL Server", "Python", "Streamlit"],
+      "highlights": [
+        "100K+ transaction records modeled & analyzed",
+        "Customer spend segmentation & trend KPIs",
+        "Interactive Streamlit reporting dashboard"
+      ],
+      "demo_url": "",
+      "status": "Verified"
+    },
+    {
+      "slug": "nifty-100-terminal",
+      "repo": "nifty-100-terminal",
+      "title": "NIFTY 100 Terminal",
+      "subtitle": "Institutional Equity Analytics Terminal",
+      "category": "Financial Analytics / Data Science",
+      "description": "Institutional-grade NIFTY 100 terminal with 10-year historical metrics, DuPont decomposition, K-Means clustering, and NLP sentiment.",
+      "tech": ["Python", "Pandas", "Scikit-learn", "Plotly", "Streamlit"],
+      "highlights": [
+        "10-year fundamental & DuPont decomposition",
+        "Multi-factor screener & peer radar benchmarking",
+        "K-Means clustering & NLP sentiment extraction"
+      ],
+      "demo_url": "",
+      "status": "Verified"
+    },
+    {
+      "slug": "real-estate-advisor",
+      "repo": "Real-Estate-Investment-Advisor",
+      "title": "Real Estate Advisor",
+      "subtitle": "250K Pan-India Property Intelligence",
+      "category": "Data Science / Predictive Modeling",
+      "description": "Property investment intelligence across 250K pan-India transactions with XGBoost classification and 5-year price forecasting.",
+      "tech": ["Python", "XGBoost", "Scikit-learn", "Pandas", "Streamlit"],
+      "highlights": [
+        "250K property transactions & 20-point EDA",
+        "XGBoost investment classification (98.2% F1)",
+        "5-year price forecasting & advisory dashboard"
+      ],
+      "demo_url": "",
+      "status": "Verified"
+    },
+    {
+      "slug": "bundesliga-intelligence",
+      "repo": "Bundesliga-Match-Intelligence",
+      "title": "Bundesliga Intelligence",
+      "subtitle": "16-Season Football Analytics & Simulation",
+      "category": "Data Engineering / Statistical Modeling",
+      "description": "16 seasons (2010–2026) of 1. & 2. Bundesliga analytics: idempotent PostgreSQL ETL, 14 quality checks, Elo-Poisson & Monte Carlo.",
+      "tech": ["PostgreSQL", "Python", "SQL", "Streamlit"],
+      "highlights": [
+        "Idempotent PostgreSQL ETL & 14 DQ checks",
+        "18 analytical SQL queries & leak-free Elo-Poisson",
+        "10,000-run Monte Carlo season simulations"
+      ],
+      "demo_url": "",
+      "status": "Verified"
+    }
+  ],
+  "additional_projects": [
+    {
+      "repo": "retail-demand-forecaster",
+      "title": "Retail Demand Forecaster",
+      "category": "Forecasting / ML",
+      "tech": "Python · LightGBM · Prophet · SHAP · Streamlit",
+      "demo_url": "https://retail-demand-forecaster.streamlit.app"
+    },
+    {
+      "repo": "aeropulse-flight-delay-analytics",
+      "title": "AeroPulse Flight Delay Analytics",
+      "category": "Data Engineering / ML",
+      "tech": "SQL (3NF Star Schema) · Python · HistGradientBoosting",
+      "demo_url": ""
+    },
+    {
+      "repo": "NSE-Stock-Analytics",
+      "title": "NSE Stock Analytics",
+      "category": "Financial SQL Analytics",
+      "tech": "SQLite · Python · Streamlit",
+      "demo_url": ""
+    },
+    {
+      "repo": "fitbase-fitness-tracker-analytics",
+      "title": "FitBase Fitness Tracker Analytics",
+      "category": "Behavioral Analytics",
+      "tech": "SQLite · Python · Streamlit",
+      "demo_url": ""
+    },
+    {
+      "repo": "bird-species-observation-analysis",
+      "title": "Bird Species Observation Analysis",
+      "category": "Ecological Analytics",
+      "tech": "SQL Server · Python · Plotly · Streamlit",
+      "demo_url": "https://bird-species-observation-analysis-5adppp8jrh6xjqws3uwfey.streamlit.app/"
+    },
+    {
+      "repo": "sugar-cosmetics-instagram-analytics",
+      "title": "Sugar Cosmetics Instagram Analytics",
+      "category": "Marketing / BI",
+      "tech": "Python · ETL · Streamlit",
+      "demo_url": ""
+    },
+    {
+      "repo": "ola-ride-insights",
+      "title": "OLA Ride Insights",
+      "category": "Mobility BI",
+      "tech": "SQLite · Power BI · Python · Streamlit",
+      "demo_url": ""
+    },
+    {
+      "repo": "mentor",
+      "title": "EchoMentor",
+      "category": "Full-Stack Web",
+      "tech": "React · TypeScript · Tailwind · Node.js · MongoDB",
+      "demo_url": ""
+    }
+  ],
+  "experience": [
+    {
+      "organization": "Bluestock Fintech",
+      "role": "Data Analytics / Fintech Intern",
+      "duration": "Verified Internship",
+      "technologies": ["Python", "SQL", "Pandas", "Financial Data Analysis"],
+      "summary": "Worked on financial market data analysis, structured data pipelines, and analytical reporting."
+    },
+    {
+      "organization": "Labmentix",
+      "role": "Data Analytics Intern",
+      "duration": "Verified Internship",
+      "technologies": ["Python", "SQL", "Power BI", "EDA"],
+      "summary": "Built end-to-end exploratory data analysis workflows, KPI dashboards, and business intelligence reports."
+    }
+  ],
+  "certifications": [
+    {
+      "issuer": "Coursera",
+      "title": "Introduction to Data Science in Python",
+      "status": "Completed"
+    },
+    {
+      "issuer": "Coursera",
+      "title": "Databases and SQL for Data Science with Python",
+      "status": "Completed"
+    }
+  ],
+  "currently_learning": [
+    "Advanced SQL & Query Optimization",
+    "Data Engineering Pipelines & Modeling",
+    "Cloud Data Platforms (BigQuery)",
+    "Data Structures & Algorithms"
+  ]
+}
