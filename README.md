@@ -12,17 +12,17 @@
 </p>
 
 <!-- Hero Card -->
-<img src="cards/hero.svg?v=2" width="100%" alt="Priyank Mishra — Number789Alpha" />
+<img src="cards/hero.svg?v=3" width="100%" alt="Priyank Mishra — Number789Alpha" />
 
 <!-- Three Linked Navigation Tiles -->
 <p>
-  <a href="https://github.com/Number789Alpha" title="Portfolio — Coming Soon"><img src="cards/tile-portfolio.svg?v=2" width="32.5%" alt="01. Portfolio — Coming Soon" /></a>
-  <a href="https://www.linkedin.com/in/priyank-mishra-b527891b4/" title="LinkedIn Profile"><img src="cards/tile-linkedin.svg?v=2" width="32.5%" alt="02. LinkedIn" /></a>
-  <a href="https://github.com/Number789Alpha/Number789Alpha/blob/main/assets/Priyank_Mishra_Resume.pdf" title="Resume (PDF)"><img src="cards/tile-resume.svg?v=2" width="32.5%" alt="03. Resume (PDF)" /></a>
+  <a href="https://github.com/Number789Alpha" title="Portfolio — Coming Soon"><img src="cards/tile-portfolio.svg?v=3" width="32.5%" alt="01. Portfolio — Coming Soon" /></a>
+  <a href="https://www.linkedin.com/in/priyank-mishra-b527891b4/" title="LinkedIn Profile"><img src="cards/tile-linkedin.svg?v=3" width="32.5%" alt="02. LinkedIn" /></a>
+  <a href="https://github.com/Number789Alpha/Number789Alpha/blob/main/assets/Priyank_Mishra_Resume.pdf" title="Resume (PDF)"><img src="cards/tile-resume.svg?v=3" width="32.5%" alt="03. Resume (PDF)" /></a>
 </p>
 
 <!-- Monthly Contributions & Streak Chart -->
-<img src="cards/contributions-chart.svg?v=2" width="100%" alt="Monthly Contributions, Streaks & Active Days" />
+<img src="cards/contributions-chart.svg?v=3" width="100%" alt="Monthly Contributions, Streaks & Active Days" />
 
 </div>
 
@@ -41,12 +41,12 @@ I am **Priyank Mishra**, a final-year **B.Tech student at Bennett University** s
 <h2 id="featured-projects">Featured Projects</h2>
 
 <div align="center">
-  <a href="https://github.com/Number789Alpha/UrbanPulse"><img src="cards/project-urbanpulse.svg?v=2" width="49%" alt="UrbanPulse — Urban Environmental Intelligence Platform" /></a>
-  <a href="https://github.com/Number789Alpha/Crickbuzz-scorecard"><img src="cards/project-cricbuzz-livestats.svg?v=2" width="49%" alt="Cricbuzz LiveStats — Cricket Data Intelligence Platform" /></a>
-  <a href="https://github.com/Number789Alpha/credit-card-analytics"><img src="cards/project-credit-card-analytics.svg?v=2" width="49%" alt="Credit Card Transaction Analytics" /></a>
-  <a href="https://github.com/Number789Alpha/nifty-100-terminal"><img src="cards/project-nifty-100-terminal.svg?v=2" width="49%" alt="NIFTY 100 Equity Analytics Terminal" /></a>
-  <a href="https://github.com/Number789Alpha/Real-Estate-Investment-Advisor"><img src="cards/project-real-estate-advisor.svg?v=2" width="49%" alt="Real Estate Investment Advisor" /></a>
-  <a href="https://github.com/Number789Alpha/Bundesliga-Match-Intelligence"><img src="cards/project-bundesliga-intelligence.svg?v=2" width="49%" alt="Bundesliga Match Intelligence" /></a>
+  <a href="https://github.com/Number789Alpha/UrbanPulse"><img src="cards/project-urbanpulse.svg?v=3" width="49%" alt="UrbanPulse — Urban Environmental Intelligence Platform" /></a>
+  <a href="https://github.com/Number789Alpha/Crickbuzz-scorecard"><img src="cards/project-cricbuzz-livestats.svg?v=3" width="49%" alt="Cricbuzz LiveStats — Cricket Data Intelligence Platform" /></a>
+  <a href="https://github.com/Number789Alpha/credit-card-analytics"><img src="cards/project-credit-card-analytics.svg?v=3" width="49%" alt="Credit Card Transaction Analytics" /></a>
+  <a href="https://github.com/Number789Alpha/nifty-100-terminal"><img src="cards/project-nifty-100-terminal.svg?v=3" width="49%" alt="NIFTY 100 Equity Analytics Terminal" /></a>
+  <a href="https://github.com/Number789Alpha/Real-Estate-Investment-Advisor"><img src="cards/project-real-estate-advisor.svg?v=3" width="49%" alt="Real Estate Investment Advisor" /></a>
+  <a href="https://github.com/Number789Alpha/Bundesliga-Match-Intelligence"><img src="cards/project-bundesliga-intelligence.svg?v=3" width="49%" alt="Bundesliga Match Intelligence" /></a>
 </div>
 
 <details>
@@ -76,9 +76,9 @@ I am **Priyank Mishra**, a final-year **B.Tech student at Bennett University** s
 <h2 id="github-statistics">GitHub Statistics & Contribution Activity</h2>
 
 <div align="center">
-  <img src="cards/contribution-graph.svg?v=2" width="100%" alt="GitHub Contribution Graph" />
+  <img src="cards/contribution-graph.svg?v=3" width="100%" alt="GitHub Contribution Graph" />
   <br />
-  <img src="cards/stats.svg?v=2" width="100%" alt="GitHub Statistics & Top Languages" />
+  <img src="cards/stats.svg?v=3" width="100%" alt="GitHub Statistics & Top Languages" />
 </div>
 
 ---

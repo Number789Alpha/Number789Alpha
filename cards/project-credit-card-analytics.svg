@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="248" viewBox="0 0 440 248" role="img">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="100%" stop-color="#151B2B"/>
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EF4444"/>
-      <stop offset="100%" stop-color="#F87171"/>
+      <stop offset="0%" stop-color="#36D6C3"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
     </linearGradient>
     <linearGradient id="accentVert" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#EF4444"/>
-      <stop offset="100%" stop-color="#991B1B"/>
+      <stop offset="0%" stop-color="#36D6C3"/>
+      <stop offset="100%" stop-color="#0F766E"/>
     </linearGradient>
   </defs>
   <style>
@@ -63,18 +63,18 @@
     .sans { font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
   </style>
   
-  <rect x="0.5" y="0.5" width="439" height="247" rx="14" fill="url(#bgGrad)" stroke="#252F47"/>
-  <line x1="24" y1="1" x2="124" y2="1" stroke="#EF4444" stroke-width="2" class="line-draw" style="animation-delay:1.70s;"/>
+  <rect x="0.5" y="0.5" width="439" height="247" rx="14" fill="url(#bgGrad)" stroke="#1F2937"/>
+  <line x1="24" y1="1" x2="124" y2="1" stroke="#36D6C3" stroke-width="2" class="line-draw" style="animation-delay:1.70s;"/>
   <g class="fade-up" style="animation-delay: 1.70s;">
-    <text x="24" y="28" class="sans" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#EF4444">DATA ANALYTICS / BUSINESS INTELLIGENCE</text>
-    <circle cx="348" cy="24" r="3.5" fill="#EF4444" class="pulse"/>
-    <text x="357" y="28" class="sans" font-size="11" font-weight="600" fill="#EF4444">Verified</text>
+    <text x="24" y="28" class="sans" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#36D6C3">DATA ANALYTICS / BUSINESS INTELLIGENCE</text>
+    <circle cx="348" cy="24" r="3.5" fill="#36D6C3" class="pulse"/>
+    <text x="357" y="28" class="sans" font-size="11" font-weight="600" fill="#36D6C3">Verified</text>
     <text x="416" y="28" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#A0A8B8">★ 1</text>
-    <text x="24" y="64" class="serif" font-size="28" fill="#FFFFFF">Credit Card Analytics</text>
+    <text x="24" y="64" class="serif" font-size="28" fill="#F8FAFC">Credit Card Analytics</text>
     <text x="24" y="84" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">100K+ Transaction Intelligence Suite</text>
     <text x="24" y="108" class="sans" font-size="12.5" fill="#A0A8B8">End-to-end credit card transaction analytics across</text><text x="24" y="126" class="sans" font-size="12.5" fill="#A0A8B8">100K+ records (2013–2024) uncovering customer spending</text>
-    <circle cx="28" cy="152" r="2" fill="#EF4444"/><text x="38" y="156" class="sans" font-size="11.5" fill="#CBD5E1">100K+ transaction records modeled &amp; analyzed</text><circle cx="28" cy="169" r="2" fill="#EF4444"/><text x="38" y="173" class="sans" font-size="11.5" fill="#CBD5E1">Customer spend segmentation &amp; trend KPIs</text><circle cx="28" cy="186" r="2" fill="#EF4444"/><text x="38" y="190" class="sans" font-size="11.5" fill="#CBD5E1">Interactive Streamlit reporting dashboard</text>
-    <rect x="24.0" y="206" width="86.0" height="22" rx="6" fill="#0B0F19" stroke="#252F47"/><text x="67.0" y="221" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#E2E8F0">SQL Server</text><rect x="117.0" y="206" width="58.8" height="22" rx="6" fill="#0B0F19" stroke="#252F47"/><text x="146.4" y="221" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#E2E8F0">Python</text><rect x="182.8" y="206" width="79.2" height="22" rx="6" fill="#0B0F19" stroke="#252F47"/><text x="222.4" y="221" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#E2E8F0">Streamlit</text>
+    <circle cx="28" cy="152" r="2" fill="#36D6C3"/><text x="38" y="156" class="sans" font-size="11.5" fill="#CBD5E1">100K+ transaction records modeled &amp; analyzed</text><circle cx="28" cy="169" r="2" fill="#36D6C3"/><text x="38" y="173" class="sans" font-size="11.5" fill="#CBD5E1">Customer spend segmentation &amp; trend KPIs</text><circle cx="28" cy="186" r="2" fill="#36D6C3"/><text x="38" y="190" class="sans" font-size="11.5" fill="#CBD5E1">Interactive Streamlit reporting dashboard</text>
+    <rect x="24.0" y="206" width="86.0" height="22" rx="6" fill="#080D18" stroke="#1F2937"/><text x="67.0" y="221" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#E2E8F0">SQL Server</text><rect x="117.0" y="206" width="58.8" height="22" rx="6" fill="#080D18" stroke="#1F2937"/><text x="146.4" y="221" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#E2E8F0">Python</text><rect x="182.8" y="206" width="79.2" height="22" rx="6" fill="#080D18" stroke="#1F2937"/><text x="222.4" y="221" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#E2E8F0">Streamlit</text>
   </g>
 
 </svg>

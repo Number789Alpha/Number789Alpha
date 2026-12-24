@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="290" height="134" viewBox="0 0 290 134" role="img">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="100%" stop-color="#151B2B"/>
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EF4444"/>
-      <stop offset="100%" stop-color="#F87171"/>
+      <stop offset="0%" stop-color="#36D6C3"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
     </linearGradient>
     <linearGradient id="accentVert" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#EF4444"/>
-      <stop offset="100%" stop-color="#991B1B"/>
+      <stop offset="0%" stop-color="#36D6C3"/>
+      <stop offset="100%" stop-color="#0F766E"/>
     </linearGradient>
   </defs>
   <style>
@@ -63,16 +63,16 @@
     .sans { font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
   </style>
   
-  <rect x="0.5" y="0.5" width="289" height="133" rx="14" fill="url(#bgGrad)" stroke="#252F47"/>
-  <line x1="20" y1="1" x2="110" y2="1" stroke="#EF4444" stroke-width="2.5" class="line-draw" style="animation-delay:0.60s;"/>
+  <rect x="0.5" y="0.5" width="289" height="133" rx="14" fill="url(#bgGrad)" stroke="#1F2937"/>
+  <line x1="20" y1="1" x2="110" y2="1" stroke="#36D6C3" stroke-width="2.5" class="line-draw" style="animation-delay:0.60s;"/>
   <g class="fade-up" style="animation-delay: 0.60s;">
-    <text x="22" y="34" class="sans" font-size="11" font-weight="600" letter-spacing="1.8" fill="#EF4444">02</text>
+    <text x="22" y="34" class="sans" font-size="11" font-weight="600" letter-spacing="1.8" fill="#36D6C3">02</text>
     <g transform="translate(242, 20)" fill="none" stroke="#A0A8B8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5M8 8v.01M12 16v-5c0-1.5 2.5-1.5 2.5 0v5"/>
     </g>
-    <text x="22" y="78" class="serif" font-size="30" fill="#FFFFFF">LinkedIn</text>
+    <text x="22" y="78" class="serif" font-size="30" fill="#F8FAFC">LinkedIn</text>
     <text x="22" y="106" class="sans" font-size="13" font-weight="500" fill="#A0A8B8">Professional Profile</text>
-    <text x="256" y="108" class="sans" font-size="16" font-weight="600" fill="#EF4444">↗<animateTransform attributeName="transform" type="translate" values="0 0; 2 -2; 0 0" dur="3s" begin="1.10s" repeatCount="indefinite"/></text>
+    <text x="256" y="108" class="sans" font-size="16" font-weight="600" fill="#36D6C3">↗<animateTransform attributeName="transform" type="translate" values="0 0; 2 -2; 0 0" dur="3s" begin="1.10s" repeatCount="indefinite"/></text>
   </g>
 
 </svg>

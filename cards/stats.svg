@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" role="img">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="100%" stop-color="#151B2B"/>
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EF4444"/>
-      <stop offset="100%" stop-color="#F87171"/>
+      <stop offset="0%" stop-color="#36D6C3"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
     </linearGradient>
     <linearGradient id="accentVert" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#EF4444"/>
-      <stop offset="100%" stop-color="#991B1B"/>
+      <stop offset="0%" stop-color="#36D6C3"/>
+      <stop offset="100%" stop-color="#0F766E"/>
     </linearGradient>
   </defs>
   <style>
@@ -63,12 +63,12 @@
     .sans { font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
   </style>
   
-  <rect x="0.5" y="0.5" width="899" height="195" rx="16" fill="url(#bgGrad)" stroke="#252F47"/>
+  <rect x="0.5" y="0.5" width="899" height="195" rx="16" fill="url(#bgGrad)" stroke="#1F2937"/>
   <g class="fade-up" style="animation-delay: 2.70s;">
-    <text x="28" y="38" class="serif" font-size="28" fill="#FFFFFF">GitHub Statistics &amp; Languages</text>
+    <text x="28" y="38" class="serif" font-size="28" fill="#F8FAFC">GitHub Statistics &amp; Languages</text>
   </g>
-  <g class="fade-up" style="animation-delay: 2.75s;"><rect x="28" y="58" width="202" height="54" rx="10" fill="#0B0F19" stroke="#252F47"/><text x="42" y="78" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">PUBLIC REPOS</text><text x="42" y="101" class="sans" font-size="19" font-weight="700" fill="#FFFFFF">21</text></g><g class="fade-up" style="animation-delay: 2.80s;"><rect x="242" y="58" width="202" height="54" rx="10" fill="#0B0F19" stroke="#252F47"/><text x="256" y="78" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">TOTAL STARS</text><text x="256" y="101" class="sans" font-size="19" font-weight="700" fill="#FFFFFF">20</text></g><g class="fade-up" style="animation-delay: 2.85s;"><rect x="456" y="58" width="202" height="54" rx="10" fill="#0B0F19" stroke="#252F47"/><text x="470" y="78" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">FOLLOWERS</text><text x="470" y="101" class="sans" font-size="19" font-weight="700" fill="#FFFFFF">0</text></g><g class="fade-up" style="animation-delay: 2.90s;"><rect x="670" y="58" width="202" height="54" rx="10" fill="#0B0F19" stroke="#252F47"/><text x="684" y="78" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">TOTAL FORKS</text><text x="684" y="101" class="sans" font-size="19" font-weight="700" fill="#FFFFFF">1</text></g>
-  <rect x="28.0" y="132" width="633.0" height="10" rx="3" fill="#EF4444" class="fade-in" style="animation-delay: 2.95s;"/><rect x="663.0" y="132" width="84.4" height="10" rx="3" fill="#38BDF8" class="fade-in" style="animation-delay: 3.00s;"/><rect x="749.4" y="132" width="84.4" height="10" rx="3" fill="#A78BFA" class="fade-in" style="animation-delay: 3.05s;"/><rect x="835.8" y="132" width="42.2" height="10" rx="3" fill="#34D399" class="fade-in" style="animation-delay: 3.10s;"/>
-  <g class="fade-in" style="animation-delay: 3.00s;"><circle cx="33" cy="166" r="4.5" fill="#EF4444"/><text x="44" y="170" class="sans" font-size="12" fill="#E2E8F0">Python <tspan fill="#A0A8B8">(75.0%)</tspan></text></g><g class="fade-in" style="animation-delay: 3.05s;"><circle cx="238" cy="166" r="4.5" fill="#38BDF8"/><text x="249" y="170" class="sans" font-size="12" fill="#E2E8F0">Jupyter Notebook <tspan fill="#A0A8B8">(10.0%)</tspan></text></g><g class="fade-in" style="animation-delay: 3.10s;"><circle cx="443" cy="166" r="4.5" fill="#A78BFA"/><text x="454" y="170" class="sans" font-size="12" fill="#E2E8F0">TypeScript <tspan fill="#A0A8B8">(10.0%)</tspan></text></g><g class="fade-in" style="animation-delay: 3.15s;"><circle cx="648" cy="166" r="4.5" fill="#34D399"/><text x="659" y="170" class="sans" font-size="12" fill="#E2E8F0">HTML <tspan fill="#A0A8B8">(5.0%)</tspan></text></g>
+  <g class="fade-up" style="animation-delay: 2.75s;"><rect x="28" y="58" width="202" height="54" rx="10" fill="#080D18" stroke="#1F2937"/><text x="42" y="78" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">PUBLIC REPOS</text><text x="42" y="101" class="sans" font-size="19" font-weight="700" fill="#F8FAFC">21</text></g><g class="fade-up" style="animation-delay: 2.80s;"><rect x="242" y="58" width="202" height="54" rx="10" fill="#080D18" stroke="#1F2937"/><text x="256" y="78" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">TOTAL STARS</text><text x="256" y="101" class="sans" font-size="19" font-weight="700" fill="#F8FAFC">20</text></g><g class="fade-up" style="animation-delay: 2.85s;"><rect x="456" y="58" width="202" height="54" rx="10" fill="#080D18" stroke="#1F2937"/><text x="470" y="78" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">FOLLOWERS</text><text x="470" y="101" class="sans" font-size="19" font-weight="700" fill="#F8FAFC">0</text></g><g class="fade-up" style="animation-delay: 2.90s;"><rect x="670" y="58" width="202" height="54" rx="10" fill="#080D18" stroke="#1F2937"/><text x="684" y="78" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">TOTAL FORKS</text><text x="684" y="101" class="sans" font-size="19" font-weight="700" fill="#F8FAFC">1</text></g>
+  <rect x="28.0" y="132" width="633.0" height="10" rx="3" fill="#36D6C3" class="fade-in" style="animation-delay: 2.95s;"/><rect x="663.0" y="132" width="84.4" height="10" rx="3" fill="#60A5FA" class="fade-in" style="animation-delay: 3.00s;"/><rect x="749.4" y="132" width="84.4" height="10" rx="3" fill="#818CF8" class="fade-in" style="animation-delay: 3.05s;"/><rect x="835.8" y="132" width="42.2" height="10" rx="3" fill="#34D399" class="fade-in" style="animation-delay: 3.10s;"/>
+  <g class="fade-in" style="animation-delay: 3.00s;"><circle cx="33" cy="166" r="4.5" fill="#36D6C3"/><text x="44" y="170" class="sans" font-size="12" fill="#E2E8F0">Python <tspan fill="#A0A8B8">(75.0%)</tspan></text></g><g class="fade-in" style="animation-delay: 3.05s;"><circle cx="238" cy="166" r="4.5" fill="#60A5FA"/><text x="249" y="170" class="sans" font-size="12" fill="#E2E8F0">Jupyter Notebook <tspan fill="#A0A8B8">(10.0%)</tspan></text></g><g class="fade-in" style="animation-delay: 3.10s;"><circle cx="443" cy="166" r="4.5" fill="#818CF8"/><text x="454" y="170" class="sans" font-size="12" fill="#E2E8F0">TypeScript <tspan fill="#A0A8B8">(10.0%)</tspan></text></g><g class="fade-in" style="animation-delay: 3.15s;"><circle cx="648" cy="166" r="4.5" fill="#34D399"/><text x="659" y="170" class="sans" font-size="12" fill="#E2E8F0">HTML <tspan fill="#A0A8B8">(5.0%)</tspan></text></g>
 
 </svg>

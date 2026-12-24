@@ -143,16 +143,16 @@ def wrap_svg(width: int, height: int, font_css: str, body: str, extra_css: str =
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="100%" stop-color="#151B2B"/>
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EF4444"/>
-      <stop offset="100%" stop-color="#F87171"/>
+      <stop offset="0%" stop-color="#36D6C3"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
     </linearGradient>
     <linearGradient id="accentVert" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#EF4444"/>
-      <stop offset="100%" stop-color="#991B1B"/>
+      <stop offset="0%" stop-color="#36D6C3"/>
+      <stop offset="100%" stop-color="#0F766E"/>
     </linearGradient>
   </defs>
   <style>
@@ -193,12 +193,12 @@ def render_hero(cfg: dict) -> str:
         portrait_svg = f"""
   <g {anim_attr(0.05, "fade-in")}>
     <clipPath id="avatarClip"><circle cx="108" cy="125" r="56"/></clipPath>
-    <circle cx="108" cy="125" r="64" fill="none" stroke="#252F47" stroke-width="1.2"/>
-    <circle cx="108" cy="125" r="64" fill="none" stroke="#EF4444" stroke-width="1.8" stroke-dasharray="90 220" stroke-linecap="round">
+    <circle cx="108" cy="125" r="64" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+    <circle cx="108" cy="125" r="64" fill="none" stroke="#36D6C3" stroke-width="1.8" stroke-dasharray="90 220" stroke-linecap="round">
       {ring_anim}
     </circle>
     <image href="{avatar_uri}" x="52" y="69" width="112" height="112" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
-    <circle cx="108" cy="125" r="56" fill="none" stroke="#EF4444" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="108" cy="125" r="56" fill="none" stroke="#36D6C3" stroke-opacity="0.45" stroke-width="1.5"/>
   </g>"""
 
     pill_svg = []
@@ -218,20 +218,20 @@ def render_hero(cfg: dict) -> str:
     dots = []
     for gx in range(660, 880, 22):
         for gy in range(28, 225, 22):
-            dots.append(f'<circle cx="{gx}" cy="{gy}" r="1" fill="#252F47"/>')
+            dots.append(f'<circle cx="{gx}" cy="{gy}" r="1" fill="#1F2937"/>')
 
     body = f"""
-  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="url(#bgGrad)" stroke="#252F47"/>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="url(#bgGrad)" stroke="#1F2937"/>
   {"".join(dots)}
-  <path d="M 24 18 L 24 12 L 42 12 M 876 232 L 876 238 L 858 238" fill="none" stroke="#EF4444" stroke-width="1.8" stroke-linecap="round"/>
-  <line x1="{text_x}" y1="42" x2="{text_x + 44}" y2="42" stroke="#EF4444" stroke-width="2" class="line-draw" style="animation-delay:0.05s;"/>
+  <path d="M 24 18 L 24 12 L 42 12 M 876 232 L 876 238 L 858 238" fill="none" stroke="#36D6C3" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="{text_x}" y1="42" x2="{text_x + 44}" y2="42" stroke="#36D6C3" stroke-width="2" class="line-draw" style="animation-delay:0.05s;"/>
   {portrait_svg}
   <g {anim_attr(0.08)}>
-    <text x="{text_x + 56}" y="46" class="sans" font-size="11" font-weight="600" letter-spacing="2.2" fill="#EF4444">PORTFOLIO PROFILE</text>
+    <text x="{text_x + 56}" y="46" class="sans" font-size="11" font-weight="600" letter-spacing="2.2" fill="#36D6C3">PORTFOLIO PROFILE</text>
   </g>
   <g {anim_attr(0.14)}>
-    <text x="{text_x}" y="102" class="serif" font-size="50" fill="#FFFFFF">{esc(name)}</text>
-    <text x="{text_x + 286}" y="102" class="serif" font-style="italic" font-size="24" fill="#EF4444">{esc(badge_text)}</text>
+    <text x="{text_x}" y="102" class="serif" font-size="50" fill="#F8FAFC">{esc(name)}</text>
+    <text x="{text_x + 286}" y="102" class="serif" font-style="italic" font-size="24" fill="#36D6C3">{esc(badge_text)}</text>
   </g>
   <g {anim_attr(0.22)}>
     <text x="{text_x}" y="140" class="sans" font-size="15" font-weight="400" fill="#A0A8B8">{esc(tagline)}</text>
@@ -250,16 +250,16 @@ def render_tile(index: str, title: str, subtitle: str, icon_path: str, delay: fl
         else f'<animateTransform attributeName="transform" type="translate" values="0 0; 2 -2; 0 0" dur="3s" begin="{delay + 0.5:.2f}s" repeatCount="indefinite"/>'
     )
     body = f"""
-  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="url(#bgGrad)" stroke="#252F47"/>
-  <line x1="20" y1="1" x2="110" y2="1" stroke="#EF4444" stroke-width="2.5" class="line-draw" style="animation-delay:{delay:.2f}s;"/>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="url(#bgGrad)" stroke="#1F2937"/>
+  <line x1="20" y1="1" x2="110" y2="1" stroke="#36D6C3" stroke-width="2.5" class="line-draw" style="animation-delay:{delay:.2f}s;"/>
   <g {anim_attr(delay)}>
-    <text x="22" y="34" class="sans" font-size="11" font-weight="600" letter-spacing="1.8" fill="#EF4444">{esc(index)}</text>
+    <text x="22" y="34" class="sans" font-size="11" font-weight="600" letter-spacing="1.8" fill="#36D6C3">{esc(index)}</text>
     <g transform="translate(242, 20)" fill="none" stroke="#A0A8B8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       {icon_path}
     </g>
-    <text x="22" y="78" class="serif" font-size="30" fill="#FFFFFF">{esc(title)}</text>
+    <text x="22" y="78" class="serif" font-size="30" fill="#F8FAFC">{esc(title)}</text>
     <text x="22" y="106" class="sans" font-size="13" font-weight="500" fill="#A0A8B8">{esc(subtitle)}</text>
-    <text x="256" y="108" class="sans" font-size="16" font-weight="600" fill="#EF4444">↗{arrow_anim}</text>
+    <text x="256" y="108" class="sans" font-size="16" font-weight="600" fill="#36D6C3">↗{arrow_anim}</text>
   </g>
 """
     return wrap_svg(w, h, font_css, body)
@@ -290,9 +290,9 @@ def render_contributions_chart(stats: dict) -> str:
         kw = 196 if idx < 3 else 224
         kpi_svg.append(
             f'<g {anim_attr(0.95 + idx * 0.06)}>'
-            f'<rect x="{kx}" y="72" width="{kw}" height="56" rx="10" fill="#0B0F19" stroke="#252F47"/>'
+            f'<rect x="{kx}" y="72" width="{kw}" height="56" rx="10" fill="#080D18" stroke="#1F2937"/>'
             f'<text x="{kx + 14}" y="92" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">{esc(label)}</text>'
-            f'<text x="{kx + 14}" y="116" class="sans" font-size="18" font-weight="700" fill="#EF4444">{esc(val)}</text>'
+            f'<text x="{kx + 14}" y="116" class="sans" font-size="18" font-weight="700" fill="#36D6C3">{esc(val)}</text>'
             f"</g>"
         )
         kx += kw + 12
@@ -303,7 +303,7 @@ def render_contributions_chart(stats: dict) -> str:
     bar_w = 42
     gap = (844 - len(monthly) * bar_w) / max(len(monthly) - 1, 1)
 
-    bars_svg = [f'<line x1="28" y1="{chart_bottom}" x2="872" y2="{chart_bottom}" stroke="#252F47" stroke-width="1"/>']
+    bars_svg = [f'<line x1="28" y1="{chart_bottom}" x2="872" y2="{chart_bottom}" stroke="#1F2937" stroke-width="1"/>']
     for idx, m in enumerate(monthly):
         bx = 28 + idx * (bar_w + gap)
         count = m["count"]
@@ -323,10 +323,10 @@ def render_contributions_chart(stats: dict) -> str:
             )
 
         val_txt = (
-            f'<text x="{bx + bar_w / 2:.1f}" y="{by - 6}" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF" class="sans fade-in" style="animation-delay: {delay + 0.15:.2f}s;">{count}</text>'
+            f'<text x="{bx + bar_w / 2:.1f}" y="{by - 6}" text-anchor="middle" font-size="11" font-weight="600" fill="#F8FAFC" class="sans fade-in" style="animation-delay: {delay + 0.15:.2f}s;">{count}</text>'
             if count > 0 and not STATIC
             else (
-                f'<text x="{bx + bar_w / 2:.1f}" y="{by - 6}" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#FFFFFF">{count}</text>'
+                f'<text x="{bx + bar_w / 2:.1f}" y="{by - 6}" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F8FAFC">{count}</text>'
                 if count > 0
                 else ""
             )
@@ -335,9 +335,9 @@ def render_contributions_chart(stats: dict) -> str:
         bars_svg.append(anim_rect + val_txt + lbl_txt)
 
     body = f"""
-  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="url(#bgGrad)" stroke="#252F47"/>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="url(#bgGrad)" stroke="#1F2937"/>
   <g {anim_attr(0.90)}>
-    <text x="28" y="42" class="serif" font-size="30" fill="#FFFFFF">{esc(title)}</text>
+    <text x="28" y="42" class="serif" font-size="30" fill="#F8FAFC">{esc(title)}</text>
     <text x="872" y="40" text-anchor="end" class="sans" font-size="12.5" fill="#A0A8B8">{esc(subtitle)}</text>
   </g>
   {"".join(kpi_svg)}
@@ -368,13 +368,13 @@ def render_project_card(proj: dict, repo_data: dict | None, idx: int) -> str:
     )
     font_css = build_font_css(title, all_body)
 
-    status_color = "#22C55E" if status == "Live" else "#EF4444"
+    status_color = "#22C55E" if status == "Live" else "#36D6C3"
     desc_svg = "".join(
         f'<text x="24" y="{108 + i * 18}" class="sans" font-size="12.5" fill="#A0A8B8">{esc(line)}</text>'
         for i, line in enumerate(desc_lines)
     )
     hl_svg = "".join(
-        f'<circle cx="28" cy="{152 + i * 17}" r="2" fill="#EF4444"/>'
+        f'<circle cx="28" cy="{152 + i * 17}" r="2" fill="#36D6C3"/>'
         f'<text x="38" y="{156 + i * 17}" class="sans" font-size="11.5" fill="#CBD5E1">{esc(hl)}</text>'
         for i, hl in enumerate(highlights)
     )
@@ -386,20 +386,20 @@ def render_project_card(proj: dict, repo_data: dict | None, idx: int) -> str:
         if tx + tw > 416:
             break
         tech_svg.append(
-            f'<rect x="{tx:.1f}" y="206" width="{tw:.1f}" height="22" rx="6" fill="#0B0F19" stroke="#252F47"/>'
+            f'<rect x="{tx:.1f}" y="206" width="{tw:.1f}" height="22" rx="6" fill="#080D18" stroke="#1F2937"/>'
             f'<text x="{tx + tw / 2:.1f}" y="221" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#E2E8F0">{esc(t)}</text>'
         )
         tx += tw + 7
 
     body = f"""
-  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="url(#bgGrad)" stroke="#252F47"/>
-  <line x1="24" y1="1" x2="124" y2="1" stroke="#EF4444" stroke-width="2" class="line-draw" style="animation-delay:{delay:.2f}s;"/>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="url(#bgGrad)" stroke="#1F2937"/>
+  <line x1="24" y1="1" x2="124" y2="1" stroke="#36D6C3" stroke-width="2" class="line-draw" style="animation-delay:{delay:.2f}s;"/>
   <g {anim_attr(delay)}>
-    <text x="24" y="28" class="sans" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#EF4444">{esc(category.upper())}</text>
+    <text x="24" y="28" class="sans" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#36D6C3">{esc(category.upper())}</text>
     <circle cx="348" cy="24" r="3.5" fill="{status_color}" class="pulse"/>
     <text x="357" y="28" class="sans" font-size="11" font-weight="600" fill="{status_color}">{esc(status)}</text>
     <text x="416" y="28" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#A0A8B8">★ {stars}</text>
-    <text x="24" y="64" class="serif" font-size="28" fill="#FFFFFF">{esc(title)}</text>
+    <text x="24" y="64" class="serif" font-size="28" fill="#F8FAFC">{esc(title)}</text>
     <text x="24" y="84" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">{esc(subtitle)}</text>
     {desc_svg}
     {hl_svg}
@@ -426,11 +426,11 @@ def render_contribution_graph(stats: dict) -> str:
     weeks = [grid_days[i : i + 7] for i in range(0, len(grid_days), 7)][-53:]
 
     level_colors = {
-        0: ("#151B2B", "#1E273D"),
-        1: ("#4C1419", "#631B22"),
-        2: ("#8C1D24", "#A6232B"),
-        3: ("#C82832", "#DC2626"),
-        4: ("#EF4444", "#F87171"),
+        0: ("#111827", "#1F2937"),
+        1: ("#0F3B3A", "#134E4A"),
+        2: ("#176B64", "#0D9488"),
+        3: ("#22A89B", "#14B8A6"),
+        4: ("#36D6C3", "#5EEAD4"),
     }
 
     cell = 12
@@ -478,9 +478,9 @@ def render_contribution_graph(stats: dict) -> str:
 
     font_css = build_font_css(title, subtitle + "JanFebMarAprMayJunJulAugSepOctNovDecMonWedFriLessMore")
     body = f"""
-  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="url(#bgGrad)" stroke="#252F47"/>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="url(#bgGrad)" stroke="#1F2937"/>
   <g {anim_attr(2.10)}>
-    <text x="28" y="38" class="serif" font-size="28" fill="#FFFFFF">{esc(title)}</text>
+    <text x="28" y="38" class="serif" font-size="28" fill="#F8FAFC">{esc(title)}</text>
     <text x="872" y="36" text-anchor="end" class="sans" font-size="12.5" fill="#A0A8B8">{esc(subtitle)}</text>
   </g>
   {"".join(month_labels)}
@@ -510,14 +510,14 @@ def render_stats_card(stats: dict) -> str:
     for idx, (label, val) in enumerate(kpis):
         kpi_svg.append(
             f'<g {anim_attr(2.75 + idx * 0.05)}>'
-            f'<rect x="{kx}" y="58" width="202" height="54" rx="10" fill="#0B0F19" stroke="#252F47"/>'
+            f'<rect x="{kx}" y="58" width="202" height="54" rx="10" fill="#080D18" stroke="#1F2937"/>'
             f'<text x="{kx + 14}" y="78" class="sans" font-size="10" font-weight="600" letter-spacing="1.4" fill="#A0A8B8">{esc(label)}</text>'
-            f'<text x="{kx + 14}" y="101" class="sans" font-size="19" font-weight="700" fill="#FFFFFF">{esc(val)}</text>'
+            f'<text x="{kx + 14}" y="101" class="sans" font-size="19" font-weight="700" fill="#F8FAFC">{esc(val)}</text>'
             f"</g>"
         )
         kx += 214
 
-    lang_colors = ["#EF4444", "#38BDF8", "#A78BFA", "#34D399"]
+    lang_colors = ["#36D6C3", "#60A5FA", "#818CF8", "#34D399"]
     bar_x = 28
     total_bar_w = 844
     bar_svg = []
@@ -539,9 +539,9 @@ def render_stats_card(stats: dict) -> str:
         lx += 205
 
     body = f"""
-  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="url(#bgGrad)" stroke="#252F47"/>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="url(#bgGrad)" stroke="#1F2937"/>
   <g {anim_attr(2.70)}>
-    <text x="28" y="38" class="serif" font-size="28" fill="#FFFFFF">{esc(title)}</text>
+    <text x="28" y="38" class="serif" font-size="28" fill="#F8FAFC">{esc(title)}</text>
   </g>
   {"".join(kpi_svg)}
   {"".join(bar_svg)}
