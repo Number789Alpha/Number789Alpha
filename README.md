@@ -94,7 +94,7 @@ I am **Priyank Mishra**, a final-year **B.Tech student at Bennett University** s
   <tr>
     <td><strong>Programming Languages</strong></td>
     <td>Python, SQL</td>
-    <td>—</td>
+    <td>T-SQL, CTEs &amp; Window Functions, Python Scripting</td>
   </tr>
   <tr>
     <td><strong>Data Analytics &amp; Science</strong></td>
