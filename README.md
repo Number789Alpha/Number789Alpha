@@ -33,7 +33,7 @@
 I am **Priyank Mishra**, a final-year **B.Tech student at Bennett University** specializing in **Data Science**.
 
 - **Core Focus:** Transforming raw data into meaningful insights, building analytical solutions, designing reliable databases, and developing data-driven software applications.
-- **Primary Stack:** Python, SQL, Java, C++, JavaScript, and modern BI & data engineering tooling.
+- **Primary Stack:** Python, SQL, and modern BI & data engineering tooling.
 - **Philosophy:** Continuous learning, practical implementation, and building projects that solve real-world problems.
 
 ---
@@ -94,7 +94,7 @@ I am **Priyank Mishra**, a final-year **B.Tech student at Bennett University** s
   <tr>
     <td><strong>Programming Languages</strong></td>
     <td>Python, SQL</td>
-    <td>Java, C++, JavaScript</td>
+    <td>—</td>
   </tr>
   <tr>
     <td><strong>Data Analytics &amp; Science</strong></td>
