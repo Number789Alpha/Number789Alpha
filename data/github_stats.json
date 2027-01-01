@@ -255,11 +255,6 @@
     },
     "monthly": [
       {
-        "month": "2026-01",
-        "label": "Jan",
-        "count": 0
-      },
-      {
         "month": "2026-02",
         "label": "Feb",
         "count": 0
@@ -313,6 +308,11 @@
         "month": "2026-12",
         "label": "Dec",
         "count": 18
+      },
+      {
+        "month": "2027-01",
+        "label": "Jan",
+        "count": 0
       }
     ],
     "days": [
@@ -2158,6 +2158,11 @@
       },
       {
         "date": "2026-12-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2027-01-01",
         "count": 0,
         "level": 0
       }
